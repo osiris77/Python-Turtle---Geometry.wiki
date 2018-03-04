@@ -1,1 +1,3 @@
-Welcome to the Python-Turtle---Geometry wiki!
+[[Imhotep|Imhotep]]
+
+![](https://github.com/osiris77/Python-Turtle---Geometry/blob/master/screenshots/imhotep.jpg)
